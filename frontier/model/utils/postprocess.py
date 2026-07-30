@@ -1,3 +1,4 @@
+from __future__ import annotations
 import numpy as np
 from .helpers import denormalize_df, get_cls_bin_edges
 

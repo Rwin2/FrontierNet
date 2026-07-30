@@ -1,3 +1,4 @@
+from __future__ import annotations
 import torch
 import logging
 from frontier.model.utils.preprocess import preprocess

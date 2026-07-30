@@ -1,3 +1,4 @@
+from __future__ import annotations
 import open3d as o3d
 import numpy as np
 import cv2

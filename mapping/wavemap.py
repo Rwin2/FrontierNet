@@ -1,3 +1,4 @@
+from __future__ import annotations
 import numpy as np
 import pywavemap as wave
 from pywavemap import InterpolationMode

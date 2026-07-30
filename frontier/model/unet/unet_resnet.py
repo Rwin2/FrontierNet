@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Optional, Union, List
 from segmentation_models_pytorch.encoders import get_encoder
 from .unet_parts import UnetDecoder, PredictionModel, SegmentationHead, DfRegressionHead
